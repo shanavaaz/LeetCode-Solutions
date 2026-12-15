@@ -18,6 +18,7 @@ My LeetCode solutions
 | [0008-string-to-integer-atoi](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
@@ -45,6 +46,7 @@ My LeetCode solutions
 | [0040-combination-sum-ii](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0399-evaluate-division](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -55,6 +57,7 @@ My LeetCode solutions
 | [0012-integer-to-roman](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0187-repeated-dna-sequences](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -105,6 +108,7 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Backtracking
 |  |
@@ -143,4 +147,16 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
