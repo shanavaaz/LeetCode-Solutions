@@ -24,6 +24,7 @@ My LeetCode solutions
 | [0242-valid-anagram](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0399-evaluate-division](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 ## Math
 |  |
 | ------- |
@@ -45,6 +46,7 @@ My LeetCode solutions
 | [0049-group-anagrams](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0399-evaluate-division](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Hash Table
 |  |
@@ -57,6 +59,7 @@ My LeetCode solutions
 | [0205-isomorphic-strings](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0383-ransom-note) |
+| [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Sorting
 |  |
