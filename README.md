@@ -48,6 +48,7 @@ My LeetCode solutions
 | [0128-longest-consecutive-sequence](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0399-evaluate-division](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [0416-partition-equal-subset-sum](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Hash Table
@@ -109,6 +110,7 @@ My LeetCode solutions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0416-partition-equal-subset-sum](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Backtracking
 |  |
@@ -159,4 +161,12 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
