@@ -40,6 +40,7 @@ My LeetCode solutions
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 ## Array
 |  |
@@ -48,6 +49,7 @@ My LeetCode solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0040-combination-sum-ii](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
@@ -115,6 +117,7 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0139-word-break](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0416-partition-equal-subset-sum](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/2597-the-number-of-beautiful-subsets) |
