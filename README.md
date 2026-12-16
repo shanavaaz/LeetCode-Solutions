@@ -10,6 +10,7 @@ My LeetCode solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0443-string-compression](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0443-string-compression) |
 ## String
 |  |
 | ------- |
@@ -25,6 +26,7 @@ My LeetCode solutions
 | [0242-valid-anagram](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0399-evaluate-division](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [0443-string-compression](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0929-unique-email-addresses](https://github.com/shanavaaz/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 ## Math
 |  |
